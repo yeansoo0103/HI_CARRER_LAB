@@ -1,0 +1,33 @@
+﻿skill,label,difficulty,inherits_programming
+network,네트워크 설계·운영,3,0
+req,요구사항·사양 분석,2,0
+linux,Linux·스크립트·OS,2,0
+python,Python,2,1
+debug,디버깅·문제 해결,1,0
+jsts,JavaScript/TypeScript,2,1
+sql,SQL·DBMS,2,0
+cpp,C/C++,3,1
+cloud,클라우드,3,0
+security,정보보안 지식·보안 정책,2,0
+java,Java,3,1
+design,소프트웨어 설계·아키텍처,3,0
+circuit,전자·전기 회로 이해,3,0
+proto,프로토타입 개발,1,0
+analysis,데이터 분석·통계·시각화,3,0
+dmodel,데이터 모델링·DB 설계,2,0
+git,Git·형상관리,1,0
+web,웹 개발(HTML/CSS 등),2,0
+drawing,기술 도면·설계 도구,2,0
+hwtest,하드웨어·전자 시험·측정,3,0
+dbops,DB·시스템 운영·백업,2,0
+write,기술 문서·보고서 작성,1,0
+pipeline,데이터 처리·파이프라인,3,0
+ml,머신러닝·AI,4,0
+test,소프트웨어 테스트,1,0
+solder,납땜·조립·장비 설정,1,0
+algo,알고리즘·컴퓨터 과학,3,0
+hacking,윤리적 해킹·취약점 분석,3,0
+hwarch,컴퓨터 하드웨어·아키텍처,3,0
+research,연구 수행·연구 윤리,4,0
+math,수학·물리·공학 원리,4,0
+pm,프로젝트·일정 관리,2,0
